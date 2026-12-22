@@ -1,0 +1,6 @@
+{
+  "name": "TradeSutra",
+  "description": "Clean light-mode NSE/BSE trading journal with P&L calendar, strike-price risk and reward calculator with auto index lot sizes, simple challenges, strategies, and native-app bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
